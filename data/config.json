@@ -1,0 +1,16 @@
+{
+  "whisper_model": "base",
+  "whisper_language": "zh",
+  "gpu_enabled": true,
+  "worker_count": 5,
+  "ffmpeg_path": "ffmpeg",
+  "temp_dir": "temp",
+  "output_dir": "output",
+  "video_format": "mp4",
+  "video_quality": "medium",
+  "keywords": [
+    "待货区",
+    "待货",
+    "货区"
+  ]
+}

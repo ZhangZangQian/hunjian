@@ -1,0 +1,34 @@
+# 社媒带货混剪系统 - Python 依赖
+# 核心版本: Python 3.11+
+
+# GUI 框架
+PySide6==6.6.1
+
+# 视频处理
+opencv-python==4.8.1.78
+numpy==1.26.2
+
+# 语音识别
+openai-whisper==20231117
+torch==2.1.2
+torchaudio==2.1.2
+
+# 音频处理
+ffmpeg-python==0.2.0
+
+# 数据库
+sqlalchemy==2.0.23
+
+# 工具库
+psutil==5.9.6
+python-dotenv==1.0.0
+
+# 开发工具
+black==23.12.1
+flake8==7.0.0
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-asyncio==0.21.1
+
+# 日志
+colorlog==6.8.0
